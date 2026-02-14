@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(45deg, #ff0000, #00ff00, #0000ff, #ffff00, #ff00ff);
+    background-size: 400% 400%;
+    animation: crazy 0.5s ease infinite;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes crazy {
+    0% { background-position: 0% 0%; filter: hue-rotate(0deg); }
+    25% { background-position: 100% 0%; filter: hue-rotate(90deg); }
+    50% { background-position: 100% 100%; filter: hue-rotate(180deg); }
+    75% { background-position: 0% 100%; filter: hue-rotate(270deg); }
+    100% { background-position: 0% 0%; filter: hue-rotate(360deg); }
+}
+
+.container {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 40px;
+    border-radius: 20px;
+    border: 3px solid #ff00ff;
+    box-shadow: 0 0 50px #ff00ff, 0 0 100px #00ffff;
+    transform: rotate(0deg);
+    animation: shake 0.2s infinite;
+}
+
+@keyframes shake {
+    0% { transform: rotate(0deg) scale(1); }
+    25% { transform: rotate(1deg) scale(1.02); }
+    50% { transform: rotate(-1deg) scale(0.98); }
+    75% { transform: rotate(1deg) scale(1.01); }
+    100% { transform: rotate(0deg) scale(1); }
+}
+
+.hidden {
+    display: none;
+}
+
+input {
+    display: block;
+    width: 250px;
+    padding: 15px;
+    margin-bottom: 20px;
+    background: black;
+    border: 2px solid #ff00ff;
+    color: #00ff00;
+    font-size: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #00ffff;
+    box-shadow: 0 0 30px #00ffff;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: black;
+    border: 2px solid #ff00ff;
+    color: #ffff00;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0s;
+}
+
+button:hover {
+    background: #ff00ff;
+    color: black;
+    border-color: #00ffff;
+    transform: scale(1.1);
+}
+
+#error-message {
+    color: red;
+    margin-top: 10px;
+    font-size: 16px;
+    min-height: 20px;
+}
+
+#typing-text {
+    color: #00ffff;
+    font-size: 35px;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 0 0 20px #ff00ff, 0 0 40px #00ff00;
+    animation: blink 0.3s infinite;
+    direction: rtl;
+}
+
+@keyframes blink {
+    0% { opacity: 1; text-shadow: 0 0 20px #ff00ff; }
+    50% { opacity: 0.8; text-shadow: 0 0 40px #00ffff; }
+    100% { opacity: 1; text-shadow: 0 0 20px #00ff00; }
+}
